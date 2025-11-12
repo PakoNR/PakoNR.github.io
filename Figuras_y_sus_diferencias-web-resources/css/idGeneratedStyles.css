@@ -1,0 +1,38 @@
+body, div, dl, dt, dd, h1, h2, h3, h4, h5, h6, p, pre, code, blockquote {
+	margin:0;
+	padding:0;
+	border-width:0;
+}
+body {
+	-epub-hyphens:auto;
+}
+#_idVideo000 {
+	height:100.00%;
+	width:100.00%;
+}
+#_idContainer000 {
+	display:inline-block;
+	height:540px;
+	text-align:left;
+	width:720px;
+}
+#_idContainer001, #_idContainer002, #_idContainer003 {
+	display:inline-block;
+	height:612px;
+	width:792px;
+}
+object._idGenObjectAttribute-1 {
+	height:100.00%;
+	width:100.00%;
+}
+img._idGenObjectAttribute-2 {
+	height:100.00%;
+	min-width:100%;
+	width:100.00%;
+}
+div._idGenObjectStyleOverride-1 {
+	border-width:0px;
+}
+div._idGenObjectLayout-1 {
+	text-align:center;
+}
